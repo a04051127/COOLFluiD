@@ -36,6 +36,7 @@ my @libraries = ( "mpi",
                   "tvmet",
                   "cblas",
                   "google_perftools",
+                  "mutationpp",
 		  "plato",
                   "cuda");
 
@@ -93,6 +94,8 @@ my %default_options = (
     'with_singleexec' => 0, # only coolfluid-solver will be compiled
     'withcurl'        => 0,
     'with_craystatic' => 0,
+    'with_mutationpp' => 0,
+    'with_mutationpp_debug' => 0,
     'with_plato'      => 0,
     'with_paralution' => 0,
     'paralution_dir'  => "", 
@@ -150,6 +153,9 @@ my %default_options = (
     'gsl_dir'              => "",
     'gsl_librarydir'       => "/usr/lib64",
     'gsl_includedir'       => "/usr/include",
+    'mutationpp_dir'       => "",
+    'mutationpp_librarydir' => "/usr/lib64",
+    'mutationpp_includedir' => "/usr/include",
     'plato_dir'       => "",
     'plato_librarydir' => "/usr/lib64",
     'plato_includedir' => "/usr/include",
@@ -794,6 +800,8 @@ sub setup_deps()
 			"lapack_dir",
 			"gsl_includedir",
 			"gsl_librarydir",
+                        "mutationpp_librarydir",
+                        "mutationpp_includedir",
 			"plato_librarydir",
                         "plato_includedir",
 			"cgns_dir",
@@ -961,6 +969,8 @@ sub setup_cfgoptions()
   setup_option('with_singleexec',     'CF_ENABLE_SINGLEEXEC');
   setup_option('withcurl',            'CF_ENABLE_CURL');
   setup_option('with_craystatic',     'CF_ENABLE_CRAYSTATIC');
+  setup_option('with_mutationpp',     'CF_ENABLE_MUTATIONPP');
+  setup_option('with_mutationpp_debug', 'CF_ENABLE_MUTATIONPP_DEBUG');
   setup_option('with_plato',          'CF_ENABLE_PLATO');
   setup_option('with_paralution',     'CF_ENABLE_PARALUTION'); 
   setup_option('with_gsl',            'CF_ENABLE_GSL');

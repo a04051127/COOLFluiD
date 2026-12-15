@@ -389,6 +389,13 @@ IF (CF_ENABLE_OMP)
  ADD_DEFINITIONS  ( -DCF_HAVE_OMP )
 ENDIF()
 
+# mutation++
+IF ( CF_ENABLE_MUTATIONPP OR CF_ENABLE_MUTATIONPP_DEBUG )
+FIND_PACKAGE(Mutationpp)    # mutation++ library
+# define CF_HAVE_MUTATIONPP only if enabled to do so
+ADD_DEFINITIONS  ( -DCF_HAVE_MUTATIONPP )
+ENDIF()
+
 # PLATO
 IF ( CF_ENABLE_PLATO )
 FIND_PACKAGE(PLATO)    # PLATO library
@@ -467,6 +474,28 @@ SET ( coolfluid_solver_exe ${COOLFluiD_BINARY_DIR}/apps/Solver/coolfluid-solver 
 MESSAGE ("###### coolfluid_solver_exe is ${coolfluid_solver_exe}")
 MARK_AS_ADVANCED ( coolfluid_solver_exe )
 #ENDIF()
+
+# check existence of Mutation* libraries and set corresponding environmental variables
+IF (EXISTS "${COOLFluiD_SOURCE_DIR}/plugins/Mutation") 
+  SET(CF_HAVE_MUTATION1 1 CACHE BOOL "Found Mutation library")
+  LOG ( "${COOLFluiD_SOURCE_DIR}/plugins/Mutation exists" )
+ELSE()
+  SET(CF_HAVE_MUTATION1 0 CACHE BOOL "Not found Mutation library")
+ENDIF()
+
+IF (EXISTS "${COOLFluiD_SOURCE_DIR}/plugins/Mutation2.0") 
+  SET(CF_HAVE_MUTATION2 1 CACHE BOOL "Found Mutation2 library")
+  LOG ( "${COOLFluiD_SOURCE_DIR}/plugins/Mutation2.0 exists" )
+ELSE()
+  SET(CF_HAVE_MUTATION2 0 CACHE BOOL "Not found Mutation2 library")
+ENDIF()
+
+IF (EXISTS "${COOLFluiD_SOURCE_DIR}/plugins/Mutation2.0.0") 
+  SET(CF_HAVE_MUTATION2OLD 1 CACHE BOOL "Found Mutation2OLD library")
+  LOG ( "${COOLFluiD_SOURCE_DIR}/plugins/Mutation2.0.0 exists" )
+ELSE()
+  SET(CF_HAVE_MUTATION2OLD 0 CACHE BOOL "Not found Mutation2OLD library")
+ENDIF()
 
 # local plugins
 INCLUDE_DIRECTORIES( ${COOLFluiD_SOURCE_DIR}/plugins )

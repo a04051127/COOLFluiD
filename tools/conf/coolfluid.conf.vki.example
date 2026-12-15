@@ -45,15 +45,33 @@ gsl_librarydir = /usr/lib64
 # activate the following option for large meshes (>50 million cells) 
 # with_longint = 1 
 
+#with_mutationpp = 1
+#mutationpp_dir = /data1/andrea/mutation++
+#mutationpp_includedir = /data1/andrea/mutation++/trunk/install/include/mutation++
+#mutationpp_librarydir = /data1/andrea/mutation++/trunk/install/lib
+
 #assertions = 0
 mods-getall = 1
 
 # enable doxygen
 withdocs = 1
 
+lib_Mutation2OLD  = off
+lib_Mutation2OLDI = off
+lib_Mutation2     = off
+lib_Mutation2I    = off
+lib_Mutation      = off
+lib_MutationI     = off
+
+# names of the extra modules to download
+extra_mods_list = Mutation,Mutation2.0,Mutation2.0.0
+# URL from which extra modules are downloadable (order must match extra_mods_list)
+extra_mods_url  = https://minarossa.vki.ac.be/svn/coolfluid-plugins/Mutation,https://minarossa.vki.ac.be/svn/coolfluid-plugins/Mutation2.0,https://minarossa.vki.ac.be/svn/coolfluid-plugins/Mutation2.0.0
 #
 #mod_ClientServer = off
 #mod_DiscontGalerkin = off
+#mod_MutationPanesi = off
+#mod_MutationUsage = off
 #
 cmake_generator = kdev
 #

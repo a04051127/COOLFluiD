@@ -28,10 +28,16 @@ rm -fr run.sh.0 run.sh.1
 rm -fr $DEPSDIR/tmp/
 ./install-coolfluid-deps.pl --install=openmpi,parmetis,boost --install-dir=$DEPSDIR --install-mpi-dir=$DEPSDIR --tmp-dir=$DEPSDIR/tmp
 
-export PATH=$DEPSDIR/bin:$PATH
+# install mutation++
+cd $DEPSDIR/mutation++
+mkdir build ; cd build ; cmake .. ; make -j4 ; make install
+
+export PATH=$DEPSDIR/bin:$DEPSDIR/mutation++/install/bin:$PATH
 echo 'PATH is $PATH'
-export LD_LIBRARY_PATH=$DEPSDIR/lib:$LD_LIBRARY_PATH
+export LD_LIBRARY_PATH=$DEPSDIR/lib:$DEPSDIR/mutation++/install/lib:$LD_LIBRARY_PATH
 echo 'LD_LIBRARY_PATH is $LD_LIBRARY_PATH'
+export MPP_DATA_DIRECTORY=$DEPSDIR/mutation++/data
+echo 'MPP_DATA_DIRECTORY is $MPP_DATA_DIRECTORY'
 
 #install PARADEv3.2.1
 export COMPILER=GNU
