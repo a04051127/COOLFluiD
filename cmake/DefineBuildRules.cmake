@@ -1,6 +1,5 @@
 #IF (NOT CF_ENABLE_CUDA) 
 SET ( CF_LIBRARY_LINK_FLAGS "" CACHE STRING "Extra link flags for libraries" FORCE )
-#ELSE()
 #SET ( CF_LIBRARY_LINK_FLAGS "-Xcompiler" CACHE STRING "Extra link flags for libraries" FORCE )
 #ENDIF (NOT CF_ENABLE_CUDA)
 MARK_AS_ADVANCED ( CF_LIBRARY_LINK_FLAGS )
@@ -20,13 +19,8 @@ IF(UNIX)
     # respect c 89 standard (same as -std=c89)
     CF_ADD_C_FLAGS("-ansi")
 
-#IF(CF_ENABLE_MUTATIONPP)
-    # use new features from c++0x
-#    CF_ADD_CXX_FLAGS("-std=c++0x")
-#ELSE()
     # respect c++ 98 standard
     CF_ADD_CXX_FLAGS("-std=c++98")
-#ENDIF(CF_ENABLE_MUTATIONPP)
    
     # dont allow gnu extensions
     CF_ADD_CXX_FLAGS("-fno-gnu-keywords")
