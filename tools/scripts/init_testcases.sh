@@ -145,40 +145,6 @@ if [ -f plugins/MHD/testcases/COCONUT/Dipole_Shifted/2Rslvl6.CFmesh.xz ]; then
     unxz plugins/MHD/testcases/COCONUT/Dipole_Shifted/2Rslvl6.CFmesh.xz
 fi
 
-(
-    cd plugins/MHD/testcases/COCONUT/Eclipse/Mesh
-    if compgen -G 'corona_720.CFmesh.*.xz' > /dev/null; then
-        unxz corona_720.CFmesh.*.xz
-        cat corona_720.CFmesh.?? > corona_720.CFmesh
-    fi
-)
-(
-    cd plugins/MHD/testcases/COCONUT/Eclipse/MapData
-    if compgen -G '*.xz' > /dev/null; then
-        unxz map_gong_lmax25*.xz
-    fi
-)
-(
-    cd plugins/MHD/testcases/COCONUT/Eclipse600/Mesh
-    if compgen -G 'L6corona_PPDecEBC2_2024zqsLax025NHom.CFmesh.*.xz' > /dev/null; then
-        unxz L6corona_PPDecEBC2_2024zqsLax025NHom.CFmesh.*.xz
-        cat L6corona_PPDecEBC2_2024zqsLax025NHom.CFmesh.?? > L6corona_PPDecEBC2_2024zqsLax025NHom.CFmesh
-    fi
-)
-(
-    cd plugins/MHD/testcases/COCONUT/Eclipse600/MapData/First600
-    if compgen -G '*.xz' > /dev/null; then
-        unxz map_gong_lmax50_20240*.xz
-    fi
-)
-(
-    cd plugins/MHD/testcases/COCONUT/SunToEarthCR2282
-    zenodo_record='https://zenodo.org/records/23600389/files'
-    printf '\rplugins/MHD/testcases/COCONUT/SunToEarthCR2282 downloading from:\t%s\n' "[ $zenodo_record ]" >&2
-    fetch_and_extract_from_zenodo Mesh "${zenodo_record}/Mesh.tar.xz?download=1"
-    fetch_and_extract_from_zenodo MapData "${zenodo_record}/MapData.tar.xz?download=1"
-)
-
 if [ -f plugins/RadiativeTransfer/testcases/SolarCorona/corona_fullMHD.CFmesh.xz ]; then
     unxz plugins/RadiativeTransfer/testcases/SolarCorona/corona_fullMHD.CFmesh.xz
 fi

@@ -97,22 +97,6 @@ CF_ADD_PLUGIN_LIBRARY ( AeroCoefFR )
 
 ##################################################################
 
-LIST ( APPEND AeroCoefSpectralFD_files
-AeroCoefSpectralFD.hh
-EulerConsComputeAeroSpectralFD.cxx
-EulerConsComputeAeroSpectralFD.hh
-NavierStokesConsComputeAeroSpectralFD.cxx
-NavierStokesConsComputeAeroSpectralFD.hh
-NavierStokesConsComputeAeroSpectralFDCompact.cxx
-NavierStokesConsComputeAeroSpectralFDCompact.hh
-)
-
-LIST ( APPEND AeroCoefSpectralFD_requires_mods SpectralFD NavierStokes )
-LIST ( APPEND AeroCoefSpectralFD_cflibs SpectralFD NavierStokes Framework )
-CF_ADD_PLUGIN_LIBRARY ( AeroCoefSpectralFD )
-
-##################################################################
-
 LIST ( APPEND AeroCoefDG_files
 AeroCoefDG.hh
 EulerComputeAeroDG.hh
@@ -127,18 +111,6 @@ CF_ADD_PLUGIN_LIBRARY ( AeroCoefDG )
 
 ##################################################################
 
-LIST ( APPEND AeroCoefSpectralFV_files
-AeroCoefSpectralFV.hh
-EulerConsComputeAeroSpectralFV.cxx
-EulerConsComputeAeroSpectralFV.hh
-)
-
-LIST ( APPEND AeroCoefSpectralFV_requires_mods SpectralFV NavierStokes )
-LIST ( APPEND AeroCoefSpectralFV_libs SpectralFV NavierStokes Framework )
-
-CF_ADD_PLUGIN_LIBRARY ( AeroCoefSpectralFV )
-
-##################################################################
 
 LIST ( APPEND AeroCoefFRNEQ_files
 AeroCoefFRNEQ.hh

@@ -7,7 +7,7 @@ synthetic white-light / polarized-brightness channels. The images are made for d
 morphological comparison with eclipse and coronagraph observations.
 
 It reads COCONUT output directly, both `.CFmesh` restarts and Tecplot `.plt` files, so the
-results of the testcases in this directory (e.g. `Eclipse`, `Map`) can be rendered without
+results of the testcases in this directory (e.g. `Map`, `MapCR2296`) can be rendered without
 any conversion step.
 
 <p align="center">
