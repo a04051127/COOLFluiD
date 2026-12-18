@@ -21,7 +21,6 @@ Simulator.Modules.Libs = libCFmeshFileWriter libCFmeshFileReader libTecplotWrite
 #reading the mesh
   Simulator.SubSystem.Default.listTRS = InnerCells East West North South
   Simulator.SubSystem.MeshCreator = CFmeshFileReader
-  #Simulator.SubSystem.CFmeshFileReader.convertFrom = THOR2CFmesh
   Simulator.SubSystem.CFmeshFileReader.Data.FileName = 1Dgauss2.CFmesh
 
 #background flow

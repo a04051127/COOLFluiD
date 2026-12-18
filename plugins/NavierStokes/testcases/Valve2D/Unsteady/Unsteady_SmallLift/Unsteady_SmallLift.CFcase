@@ -19,7 +19,7 @@ Simulator.SimpleMaestro.GlobalMaxNumberSteps.nbSteps = 1
 
 # SubSystem Modules
 CFEnv.ExceptionLogLevel = 200
-Simulator.Modules.Libs = libCFmeshFileWriter libCFmeshFileReader libTecplotWriter libNavierStokes libTHOR2CFmesh libFiniteVolume libFiniteVolumeNavierStokes libPetscI libNewtonMethod libMeshFEMMove libFiniteElement libStructMech libFiniteElementStructMech libGambit2CFmesh libMeshTools libKOmega  libMeshToolsFVM libDpl2CFmesh
+Simulator.Modules.Libs = libCFmeshFileWriter libCFmeshFileReader libTecplotWriter libNavierStokes libFiniteVolume libFiniteVolumeNavierStokes libPetscI libNewtonMethod libMeshFEMMove libFiniteElement libStructMech libFiniteElementStructMech libGambit2CFmesh libMeshTools libKOmega  libMeshToolsFVM libDpl2CFmesh
 
 # SubSystem Parameters
 Simulator.Paths.WorkingDir = plugins/NavierStokes/testcases/Valve2D/

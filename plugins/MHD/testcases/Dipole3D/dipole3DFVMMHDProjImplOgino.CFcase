@@ -1,7 +1,6 @@
 # COOLFluiD CFcase file
 
 # Simulator Modules
-Simulator.Modules.Libs = libPetscI libCFmeshFileWriter libCFmeshFileReader libTecplotWriter libMHD libFiniteVolume libFiniteVolumeMHD libBackwardEuler libBackwardEulerMHD libGambit2CFmesh libTHOR2CFmesh
 
 # Simulator Parameters
 Simulator.Paths.WorkingDir = plugins/MHD/testcases/Dipole3D/
@@ -53,7 +52,6 @@ Simulator.SubSystem.CFmeshFileReader.Data.FileName = dipole3DOgino1200kTetra.CFm
 Simulator.SubSystem.CFmeshFileReader.Gambit2CFmesh.Discontinuous = true
 Simulator.SubSystem.CFmeshFileReader.Gambit2CFmesh.SolutionOrder = P0
 Simulator.SubSystem.CFmeshFileReader.convertFrom = Gambit2CFmesh
-#Simulator.SubSystem.CFmeshFileReader.convertFrom = THOR2CFmesh
 
 Simulator.SubSystem.ConvergenceMethod = BwdEuler
 #Simulator.SubSystem.BwdEuler.Data.CFL.Value = 0.3

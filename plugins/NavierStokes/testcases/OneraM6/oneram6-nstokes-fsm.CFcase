@@ -61,7 +61,6 @@ Simulator.SubSystem.Default.listTRS = InnerCells symmetry far_field wing
 
 Simulator.SubSystem.MeshCreator = CFmeshFileReader
 Simulator.SubSystem.CFmeshFileReader.Data.FileName = oneram6-316kn.CFmesh
-#Simulator.SubSystem.CFmeshFileReader.convertFrom = THOR2CFmesh
 Simulator.SubSystem.CFmeshFileReader.ParReadCFmesh.ParCFmeshFileReader.ParMetis.NCommonNodes = 3
 
 Simulator.SubSystem.ConvergenceMethod = BwdEuler

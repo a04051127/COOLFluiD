@@ -62,7 +62,6 @@ Simulator.SubSystem.MeshCreator = CFmeshFileReader
 Simulator.SubSystem.CFmeshFileReader.Data.FileName = nacaRDS_M0755_A0016_sol.CFmesh
 Simulator.SubSystem.CFmeshFileReader.Data.builderName = RDS
 Simulator.SubSystem.CFmeshFileReader.Data.polyTypeName = Lagrange
-#Simulator.SubSystem.CFmeshFileReader.convertFrom = THOR2CFmesh
 
 Simulator.SubSystem.ConvergenceMethod = NewtonIterator
 Simulator.SubSystem.NewtonIterator.Data.CFL.Value = 10.

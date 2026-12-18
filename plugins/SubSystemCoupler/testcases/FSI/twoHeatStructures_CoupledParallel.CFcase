@@ -22,7 +22,7 @@ Simulator.SubSystems = SubSysA
                                 SubSystemCouplerBody2:dataTransferWrite
 
 # SubSystem Modules
-Simulator.Modules.Libs = libPetscI libCFmeshFileWriter libCFmeshFileReader libTecplotWriter libCFmeshFileWriter libCFmeshFileReader libTecplotWriter   libFiniteElement libHeat libLoopMaestro libNewtonMethod libSubSystemCoupler libSubSystemCouplerHeat libTHOR2CFmesh  libFiniteElementHeat
+Simulator.Modules.Libs = libPetscI libCFmeshFileWriter libCFmeshFileReader libTecplotWriter libCFmeshFileWriter libCFmeshFileReader libTecplotWriter   libFiniteElement libHeat libLoopMaestro libNewtonMethod libSubSystemCoupler libSubSystemCouplerHeat libFiniteElementHeat
 
 Simulator.Paths.WorkingDir = plugins/SubSystemCoupler/testcases/FSI/
 Simulator.Paths.ResultsDir       = ./

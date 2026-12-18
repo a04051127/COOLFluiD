@@ -14,7 +14,7 @@ Simulator.SimpleMaestro.GlobalStopCondition = GlobalMaxNumberSteps
 Simulator.SimpleMaestro.GlobalMaxNumberSteps.nbSteps = 1
 
 # SubSystem Modules
-Simulator.Modules.Libs = libCFmeshFileWriter libCFmeshFileReader libTecplotWriter libNavierStokes libTHOR2CFmesh libFiniteVolume libFiniteVolumeNavierStokes libPetscI libNewtonMethod libMeshRigidMove libAeroCoefFVM
+Simulator.Modules.Libs = libCFmeshFileWriter libCFmeshFileReader libTecplotWriter libNavierStokes libFiniteVolume libFiniteVolumeNavierStokes libPetscI libNewtonMethod libMeshRigidMove libAeroCoefFVM
 
 # SubSystem Parameters
 Simulator.Paths.WorkingDir = plugins/NavierStokes/testcases/Naca0012/
@@ -136,7 +136,6 @@ Simulator.SubSystem.CFmeshFileReader1.Namespace = FlowNamespace
 Simulator.SubSystem.CFmeshFileReader1.Data.FileName = nacatg-fvm-6kn.CFmesh
 Simulator.SubSystem.CFmeshFileReader1.Data.builderName = FVMCC
 Simulator.SubSystem.CFmeshFileReader1.Data.polyTypeName = Lagrange
-Simulator.SubSystem.CFmeshFileReader1.THOR2CFmesh.Discontinuous = true
 #Simulator.SubSystem.CFmeshFileReader1.convertFrom = Dpl2CFmesh
 #Simulator.SubSystem.CFmeshFileReader1.Dpl2CFmesh.isHybrid = true
 

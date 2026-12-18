@@ -18,7 +18,6 @@
 #This is for Reynolds 750.000 (at length=1)
 
 # Simulation Modules
-Simulator.Modules.Libs = libPetscI libCFmeshFileWriter libCFmeshFileReader libTecplotWriter libNavierStokes libKOmega libFiniteVolume libNewtonMethod libFiniteVolumeNavierStokes libFiniteVolumeKOmega libAeroCoefFVM libMeshTools libMeshToolsFVM libSA libFiniteVolumeSA libTHOR2CFmesh
 
 CFEnv.ExceptionLogLevel    = 1000
 CFEnv.DoAssertions         = true

@@ -14,7 +14,6 @@
 #
 
 # Simulation Modules
-Simulator.Modules.Libs = libPetscI libGambit2CFmesh libCFmeshFileWriter libCFmeshFileReader libParaViewWriter libTecplotWriter libPoisson libFiniteVolume libFiniteVolumePoisson libNewtonMethod libTHOR2CFmesh
 
 CFEnv.ExceptionDumps       = false
 CFEnv.ExceptionOutputs     = false

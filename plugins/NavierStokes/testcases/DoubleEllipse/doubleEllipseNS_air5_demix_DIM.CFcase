@@ -65,9 +65,6 @@ Simulator.SubSystem.CFmeshFileReader.Data.FileName = doubleEllipseNS_DIM.CFmesh.
 Simulator.SubSystem.CFmeshFileReader.Data.UseInitValues = 0 0 0 0 1 1
 Simulator.SubSystem.CFmeshFileReader.Data.InitValues = 0 0 0 0 0.767082 0.232917
 
-Simulator.SubSystem.CFmeshFileReader.THOR2CFmesh.Discontinuous = true
-Simulator.SubSystem.CFmeshFileReader.THOR2CFmesh.SolutionOrder = P0
-#Simulator.SubSystem.CFmeshFileReader.convertFrom = THOR2CFmesh
 
 Simulator.SubSystem.LinearSystemSolver = PETSC
 Simulator.SubSystem.LSSNames = NewtonIteratorLSS

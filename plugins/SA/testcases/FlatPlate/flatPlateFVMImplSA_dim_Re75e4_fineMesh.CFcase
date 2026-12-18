@@ -20,7 +20,7 @@
 CFEnv.ErrorOnUnusedConfig = true
 
 # Simulation Modules
-Simulator.Modules.Libs = libShapeFunctions libPetscI libCFmeshFileWriter libCFmeshFileReader libTecplotWriter libNavierStokes libSA libFiniteVolume libNewtonMethod libFiniteVolumeNavierStokes libFiniteVolumeSA libTHOR2CFmesh  libAeroCoef libAeroCoefFVM libMeshTools libMeshToolsFVM 
+Simulator.Modules.Libs = libShapeFunctions libPetscI libCFmeshFileWriter libCFmeshFileReader libTecplotWriter libNavierStokes libSA libFiniteVolume libNewtonMethod libFiniteVolumeNavierStokes libFiniteVolumeSA libAeroCoef libAeroCoefFVM libMeshTools libMeshToolsFVM 
 #libCFmeshExtruder
 
 # Simulation Parameters
@@ -113,8 +113,6 @@ Simulator.SubSystem.Default.listTRS = InnerFaces SlipWall NoSlipWall Inlet Outle
 
 Simulator.SubSystem.MeshCreator = CFmeshFileReader
 Simulator.SubSystem.CFmeshFileReader.Data.FileName = flatPlateQD5.CFmesh
-#Simulator.SubSystem.CFmeshFileReader.THOR2CFmesh.Discontinuous = true
-#Simulator.SubSystem.CFmeshFileReader.THOR2CFmesh.SolutionOrder = P0
 
 Simulator.SubSystem.LinearSystemSolver = PETSC
 Simulator.SubSystem.LSSNames = NewtonIteratorLSS

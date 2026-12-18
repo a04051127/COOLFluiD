@@ -309,7 +309,7 @@ private:
   /**
    * Reads the Gmsh file in old file format
    *
-   * @pre the extension of the mesh file is ".thor"
+   * @pre the extension of the mesh file is ".msh"
    * @throw Common::FilesystemException if the file cannot be open
   */
   void readGmshFileVersion1(const boost::filesystem::path& filepath);
@@ -317,7 +317,7 @@ private:
   /**
    * Reads the Gmsh file in the second generation file format
    *
-   * @pre the extension of the mesh file is ".thor"
+   * @pre the extension of the mesh file is ".msh"
    * @throw Common::FilesystemException if the file cannot be open
   */
   void readGmshFileVersion2(const boost::filesystem::path& filepath);

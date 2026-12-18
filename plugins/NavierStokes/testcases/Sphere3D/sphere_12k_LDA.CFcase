@@ -8,7 +8,7 @@
 #
 
 # SubSystem Modules
-Simulator.Modules.Libs =  libCFmeshFileWriter libCFmeshFileReader libTecplotWriter   libNavierStokes libFluctSplit libFluctSplitHO libFluctSplitSystem libFluctSplitSystem libGambit2CFmesh libFluctSplitSpaceTime libForwardEuler libTHOR2CFmesh libFluctSplitNavierStokes
+Simulator.Modules.Libs =  libCFmeshFileWriter libCFmeshFileReader libTecplotWriter   libNavierStokes libFluctSplit libFluctSplitHO libFluctSplitSystem libFluctSplitSystem libGambit2CFmesh libFluctSplitSpaceTime libForwardEuler libFluctSplitNavierStokes
 
 # SubSystem Parameters
 Simulator.Paths.WorkingDir = plugins/NavierStokes/testcases/Sphere3D/

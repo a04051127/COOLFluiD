@@ -7,7 +7,7 @@ Simulator.Paths.WorkingDir = plugins/NavierStokes/testcases/Wedge/
 Simulator.Paths.ResultsDir       = ./
 
 # SubSystem Modules
-Simulator.Modules.Libs = libCFmeshFileWriter libCFmeshFileReader libTecplotWriter  libNavierStokes libFluctSplit libFluctSplitScalar libFluctSplitSystem libFluctSplitSpaceTime libFluctSplitSpaceTimeNavierStokes libFluctSplitNavierStokes libNewtonMethod libMeshRigidMove libTHOR2CFmesh libPetscI
+Simulator.Modules.Libs = libCFmeshFileWriter libCFmeshFileReader libTecplotWriter  libNavierStokes libFluctSplit libFluctSplitScalar libFluctSplitSystem libFluctSplitSpaceTime libFluctSplitSpaceTimeNavierStokes libFluctSplitNavierStokes libNewtonMethod libMeshRigidMove libPetscI
 
 Simulator.SubSystem.Default.PhysicalModelType     = Euler2D
 Simulator.SubSystem.Euler2D.refValues = 1. 2.366431913 2.366431913 5.3
@@ -51,7 +51,6 @@ Simulator.SubSystem.MeshCreator = CFmeshFileReader
 Simulator.SubSystem.CFmeshFileReader.Data.FileName = wedge_iter_1.CFmesh
 Simulator.SubSystem.CFmeshFileReader.Data.builderName = RDS
 Simulator.SubSystem.CFmeshFileReader.Data.polyTypeName = Lagrange
-#Simulator.SubSystem.CFmeshFileReader.convertFrom = THOR2CFmesh
 
 Simulator.SubSystem.ConvergenceMethod = NewtonIterator
 Simulator.SubSystem.NewtonIterator.Data.CFL.Value = 100.

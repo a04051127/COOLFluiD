@@ -8,7 +8,6 @@
 #
 
 # Simulator Modules
-Simulator.Modules.Libs = libCFmeshFileWriter libCFmeshFileReader libTecplotWriter libMHD libFiniteVolume libFiniteVolumeMHD libForwardEuler libGambit2CFmesh libTHOR2CFmesh
 
 # Simulator Parameters
 Simulator.Paths.WorkingDir = plugins/MHD/testcases/Jets2D/
@@ -48,7 +47,6 @@ Simulator.SubSystem.CFmeshFileReader.Data.FileName = jets2D-fine.CFmesh
 Simulator.SubSystem.CFmeshFileReader.convertFrom = Gambit2CFmesh
 Simulator.SubSystem.CFmeshFileReader.Gambit2CFmesh.Discontinuous = true
 Simulator.SubSystem.CFmeshFileReader.Gambit2CFmesh.SolutionOrder = P0
-#Simulator.SubSystem.CFmeshFileReader.convertFrom = THOR2CFmesh
 
 Simulator.SubSystem.ConvergenceMethod = FwdEuler
 #Simulator.SubSystem.FwdEuler.Data.CFL.Value = 0.5

@@ -3,7 +3,7 @@
 # This COOLFluiD CFcase file tests: 
 # 
 # High-Order CRD, Burgers2D, Forward Euler, mesh with triangles, 
-# converter from THOR to CFmesh, third-order BC (scalar) scheme, 
+# CFmesh input, third-order BC (scalar) scheme, 
 # supersonic inlet and outlet BC, High-Order Tecplot writer
 #
 ################################################################################
@@ -15,7 +15,7 @@
 #
 
 # SubSystem Modules
-Simulator.Modules.Libs = libCFmeshFileWriter libCFmeshFileReader libTecplotWriter  libForwardEuler libTHOR2CFmesh libFluctSplit libBurgers libTHOR2CFmesh libFluctSplitHO libFluctSplitScalar
+Simulator.Modules.Libs = libCFmeshFileWriter libCFmeshFileReader libTecplotWriter  libForwardEuler libFluctSplit libBurgers libFluctSplitHO libFluctSplitScalar
 
 # SubSystem Parameters
 Simulator.Paths.WorkingDir = plugins/Burgers/testcases/

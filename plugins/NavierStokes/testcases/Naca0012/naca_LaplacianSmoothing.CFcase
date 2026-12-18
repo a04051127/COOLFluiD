@@ -69,7 +69,6 @@ Simulator.SubSystem.MeshCreator = CFmeshFileReader
 Simulator.SubSystem.CFmeshFileReader.Data.FileName = naca0012SolRDS.CFmesh
 Simulator.SubSystem.CFmeshFileReader.Data.builderName = RDS
 Simulator.SubSystem.CFmeshFileReader.Data.polyTypeName = Lagrange
-#Simulator.SubSystem.CFmeshFileReader.convertFrom = THOR2CFmesh
 
 # Compute the Wall distance
 Simulator.SubSystem.DataPreProcessing = DataProcessing

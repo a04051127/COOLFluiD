@@ -2,7 +2,7 @@
 # Comments begin with "#"
 
 # Simulation Modules
-Simulator.Modules.Libs =  libCFmeshFileWriter libCFmeshFileReader libTecplotWriter  libNavierStokes libMutation libMutationI libFiniteVolume libNewtonMethod libFiniteVolumeNavierStokes libTHOR2CFmesh libForwardEuler
+Simulator.Modules.Libs =  libCFmeshFileWriter libCFmeshFileReader libTecplotWriter  libNavierStokes libMutation libMutationI libFiniteVolume libNewtonMethod libFiniteVolumeNavierStokes libForwardEuler
 
 #Simulation Parameters
 Simulator.Paths.WorkingDir = plugins/DoubleEllipsoid/testcases/
@@ -45,9 +45,6 @@ Simulator.SubSystem.Default.listTRS = InnerFaces Mirror NoSlipWall SuperInlet Su
 
 Simulator.SubSystem.MeshCreator = CFmeshFileReader
 Simulator.SubSystem.CFmeshFileReader.Data.FileName = doubleEllipsoidNS_PG.CFmesh.LAX_START
-Simulator.SubSystem.CFmeshFileReader.THOR2CFmesh.Discontinuous = true
-Simulator.SubSystem.CFmeshFileReader.THOR2CFmesh.SolutionOrder = P0
-#Simulator.SubSystem.CFmeshFileReader.convertFrom = THOR2CFmesh
 
 Simulator.SubSystem.LinearSystemSolver = PETSC
 Simulator.SubSystem.LSSNames = NewtonIteratorLSS

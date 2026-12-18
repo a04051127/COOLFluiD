@@ -115,7 +115,7 @@ private: // helper functions
   /**
    * Reads the FAST file
    *
-   * @pre the extension of the mesh file is ".thor"
+   * @pre the extension of the mesh file is ".fgrid"
    * @param filepath the full file path
    * @throw Common::FilesystemException if the file cannot be open
   */
@@ -168,16 +168,16 @@ private: // data
   /// nb of variables
   CFuint  m_nbVars;
   
-  /// nb of cells in thor
+  /// nb of cells in the FAST mesh
   CFuint m_nbCells;
   
-  /// nb of updatable nodes in thor
+  /// nb of updatable nodes in the FAST mesh
   CFuint m_nbUpdatableNodes;
   
-  /// nb of faces in thor
+  /// nb of faces in the FAST mesh
   CFuint m_nbFaces;
   
-  /// nb of patches in thor
+  /// nb of patches in the FAST mesh
   CFuint  m_nbPatches;
   
   // nodes coordinates

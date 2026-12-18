@@ -39,7 +39,6 @@ Simulator.SubSystem.Default.listTRS = Front Back Periodic Handle InnerCells
 #Simulator.SubSystem.CFmeshFileReader.Data.FileName = handle.CFmesh
 #Simulator.SubSystem.CFmeshFileReader.Data.builderName = FiniteElement
 #Simulator.SubSystem.CFmeshFileReader.Data.PolyTypeName = Lagrange
-#Simulator.SubSystem.CFmeshFileReader.convertFrom = THOR2CFmesh
 
 Simulator.SubSystem.MeshCreator = FileMeshReaderModule
 Simulator.SubSystem.FileMeshReaderModule.Data.FileName = handle-243kn.hdf5

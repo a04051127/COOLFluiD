@@ -64,7 +64,6 @@ lib_CFmeshFileReader = on
 lib_Gambit2CFmesh = on
 lib_Gmsh2CFmesh = on
 lib_Tecplot2CFmesh = on
-lib_THOR2CFmesh = on
 lib_CFmeshExtruder = on
 lib_CFmeshFileWriter = on
 lib_TecplotWriter = on

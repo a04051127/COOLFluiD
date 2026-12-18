@@ -51,7 +51,6 @@ Simulator.SubSystem.Default.listTRS = InnerCells Inlet Wall Symm Top_Wall Top_Sy
 
 Simulator.SubSystem.MeshCreator = CFmeshFileReader
 Simulator.SubSystem.CFmeshFileReader.Data.FileName = HorizontalPipe-Big.CFmesh
-#Simulator.SubSystem.CFmeshFileReader.convertFrom = THOR2CFmesh
 Simulator.SubSystem.CFmeshFileReader.Data.ScalingFactor = 1000
 Simulator.SubSystem.CFmeshFileReader.convertFrom = Gambit2CFmesh
 Simulator.SubSystem.CFmeshFileReader.Data.builderName = RDS

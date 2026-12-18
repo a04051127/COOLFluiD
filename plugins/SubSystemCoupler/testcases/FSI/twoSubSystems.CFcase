@@ -9,7 +9,7 @@ Simulator.LoopMaestro.GlobalStopCondition = GlobalMaxNumberSteps
 Simulator.LoopMaestro.GlobalMaxNumberSteps.nbSteps = 3
 
 # SubSystem Modules
-Simulator.Modules.Libs = libCFmeshFileWriter libCFmeshFileReader libTecplotWriter  libForwardEuler libTHOR2CFmesh libFluctSplit libFluctSplitScalar libFluctSplitSystem libFluctSplitSpaceTime libLinearAdv libLoopMaestro
+Simulator.Modules.Libs = libCFmeshFileWriter libCFmeshFileReader libTecplotWriter  libForwardEuler libFluctSplit libFluctSplitScalar libFluctSplitSystem libFluctSplitSpaceTime libLinearAdv libLoopMaestro
 
 Simulator.Paths.WorkingDir = plugins/SubSystemCoupler/testcases/FSI/
 Simulator.Paths.ResultsDir       = ./

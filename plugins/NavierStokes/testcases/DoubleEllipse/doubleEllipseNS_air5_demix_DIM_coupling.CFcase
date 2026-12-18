@@ -53,8 +53,6 @@ Simulator.SubSystem.CFmeshFileReader.Data.FileName = \
 #Simulator.SubSystem.CFmeshFileReader.Data.InitValues = 0 0 0 0 0.767082 0.232917
 Simulator.SubSystem.CFmeshFileReader.Data.builderName = FVMCC
 Simulator.SubSystem.CFmeshFileReader.Data.polyTypeName = Lagrange
-Simulator.SubSystem.CFmeshFileReader.THOR2CFmesh.Discontinuous = true
-Simulator.SubSystem.CFmeshFileReader.THOR2CFmesh.SolutionOrder = P0
 
 Simulator.SubSystem.LinearSystemSolver = PETSC PETSC
 Simulator.SubSystem.LSSNames = NavierStokesLSS YeLSS

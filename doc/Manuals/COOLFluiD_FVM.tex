@@ -550,22 +550,6 @@ In this case the solver expects {\tt input.msh} and {\tt input.SP} files placed 
 {\bf WATCH OUT:} {\it all Gmsh settings must be commented out when restarting from a previous CFmesh solution 
   (see Restart option).}
 
-\subsubsection{Converting from THOR files}
-
-{\bf Required libs:~} libTHOR2CFmesh.
-
-If the mesh file is not yet in CFmesh format and it's coming from the THOR code mesh format,
-the following settings must be defined:
-
-\begin{lstlisting}[breaklines]
-Simulator.SubSystem.CFmeshFileReader.THOR2CFmesh.Discontinuous = true
-Simulator.SubSystem.CFmeshFileReader.THOR2CFmesh.SolutionOrder = P0
-Simulator.SubSystem.CFmeshFileReader.convertFrom = THOR2CFmesh
-\end{lstlisting}
-In this case the solver expects a mesh file called {\tt input.thor} and a super patch file called {\tt input.SP} placed inside the working directory.\\
-{\bf WATCH OUT:} {\it all THOR settings must be commented out when restarting from a previous CFmesh solution
-  (see Restart option).}
-
 \section{Convergence Method}
 
 In the following {\tt <CMETHOD>} must be substituted with the concrete ConvergenceMethod name (e.g. BwdEuler, NewtonIterator, BDF2).

@@ -8,7 +8,7 @@
 #
 
 # SubSystem Modules
-Simulator.Modules.Libs = libCFmeshFileWriter libCFmeshFileReader libTecplotWriter   libNavierStokes libRungeKutta2 libFluctSplit libFluctSplitScalar libFluctSplitSystem libFluctSplitNavierStokes libTHOR2CFmesh libFluctSplitHO
+Simulator.Modules.Libs = libCFmeshFileWriter libCFmeshFileReader libTecplotWriter   libNavierStokes libRungeKutta2 libFluctSplit libFluctSplitScalar libFluctSplitSystem libFluctSplitNavierStokes libFluctSplitHO
 
 # SubSystem Parameters
 Simulator.Paths.WorkingDir = plugins/NavierStokes/testcases/SinusBump
@@ -47,7 +47,6 @@ Simulator.SubSystem.MeshCreator = CFmeshFileReader
 Simulator.SubSystem.CFmeshFileReader.Data.FileName = bump-coarseP2.CFmesh
 #Simulator.SubSystem.CFmeshFileReader.Data.builderName = RDS
 #Simulator.SubSystem.CFmeshFileReader.Data.polyTypeName = Lagrange
-#Simulator.SubSystem.CFmeshFileReader.convertFrom = THOR2CFmesh
 
 Simulator.SubSystem.ConvergenceMethod = RK2
 #Simulator.SubSystem.ConvergenceMethod = FwdEuler

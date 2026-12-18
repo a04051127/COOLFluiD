@@ -43,7 +43,6 @@ mod_Gambit2CFmesh = on
 mod_NavierStokes = on
 mod_Solver = on
 mod_TecplotWriter = on
-mod_THOR2CFmesh = on
 mod_Petsc = on
 mod_UFEM = on
 mod_NewtonMethod = on

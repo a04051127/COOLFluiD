@@ -16,7 +16,7 @@
 # CFEnv.TraceToStdOut = true
 
 # SubSystem Modules
-Simulator.Modules.Libs = libFileMeshReaderModule  libCFmeshFileWriter libCFmeshFileReader libTecplotWriter libForwardEuler libTHOR2CFmesh libFluctSplit libFluctSplitScalar libFluctSplitSpaceTime libLinearAdv
+Simulator.Modules.Libs = libFileMeshReaderModule  libCFmeshFileWriter libCFmeshFileReader libTecplotWriter libForwardEuler libFluctSplit libFluctSplitScalar libFluctSplitSpaceTime libLinearAdv
 
 # SubSystem Parameters
 Simulator.Paths.WorkingDir = plugins/LinearAdv/testcases/Advect3D/
@@ -60,7 +60,6 @@ Simulator.SubSystem.FileMeshReaderModule.StdReadMesh.Partitioner = ParMetis
 #Simulator.SubSystem.CFmeshFileReader.Data.fileName = cube2-coarse-fullhybrid
 #Simulator.SubSystem.CFmeshFileReader.Data.builderName = RDS
 #Simulator.SubSystem.CFmeshFileReader.Data.polyTypeName = Lagrange
-#Simulator.SubSystem.CFmeshFileReader.convertFrom = THOR2CFmesh
 
 Simulator.SubSystem.ConvergenceMethod = FwdEuler
 Simulator.SubSystem.FwdEuler.Data.CFL.Value = 0.7

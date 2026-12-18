@@ -19,7 +19,7 @@
 #CFEnv.ErrorOnUnusedConfig = true
 
 # Simulation Modules
-Simulator.Modules.Libs = libShapeFunctions libPetscI libCFmeshFileWriter libCFmeshFileReader libTecplotWriter libNavierStokes libSA libFiniteVolume libNewtonMethod libFiniteVolumeNavierStokes libFiniteVolumeSA libTHOR2CFmesh  libAeroCoef libAeroCoefFVM libMeshTools libMeshToolsFVM libCFmeshExtruder
+Simulator.Modules.Libs = libShapeFunctions libPetscI libCFmeshFileWriter libCFmeshFileReader libTecplotWriter libNavierStokes libSA libFiniteVolume libNewtonMethod libFiniteVolumeNavierStokes libFiniteVolumeSA libAeroCoef libAeroCoefFVM libMeshTools libMeshToolsFVM libCFmeshExtruder
 
 # Simulation Parameters
 Simulator.Paths.WorkingDir = plugins/SA/testcases/FlatPlate/

@@ -12,7 +12,7 @@ Simulator.LoopMaestro.AppendIter = true
 Simulator.LoopMaestro.RestartFromPreviousSolution = true
 
 # SubSystem Modules
-Simulator.Modules.Libs = libCFmeshFileWriter libCFmeshFileReader libTecplotWriter  libNewtonMethod libTHOR2CFmesh libFiniteElement libStructMech libLoopMaestro libSubSystemCoupler  libFiniteElementStructMech
+Simulator.Modules.Libs = libCFmeshFileWriter libCFmeshFileReader libTecplotWriter  libNewtonMethod libFiniteElement libStructMech libLoopMaestro libSubSystemCoupler  libFiniteElementStructMech
 
 Simulator.Paths.WorkingDir = plugins/SubSystemCoupler/testcases/FSI/
 Simulator.Paths.ResultsDir       = ./

@@ -38,7 +38,6 @@ Simulator.SubSystem.MeshCreator = CFmeshFileReader
 Simulator.SubSystem.CFmeshFileReader.Data.FileName = square-03.7kn.CFmesh
 Simulator.SubSystem.CFmeshFileReader.Data.builderName = FiniteElement
 Simulator.SubSystem.CFmeshFileReader.Data.polyTypeName = Lagrange
-#Simulator.SubSystem.CFmeshFileReader.convertFrom = THOR2CFmesh
 
 #Simulator.SubSystem.MeshCreator = FileMeshReaderModule
 #Simulator.SubSystem.FileMeshReaderModule.FileName = square-03.7kn.hdf5

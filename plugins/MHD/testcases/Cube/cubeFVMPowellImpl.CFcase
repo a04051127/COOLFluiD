@@ -2,7 +2,7 @@
 # Comments begin with "#"
 
 # Simulator Modules
-Simulator.Modules.Libs = libCFmeshFileWriter libCFmeshFileReader libTecplotWriter libMHD libFiniteVolume libFiniteVolumeMHD  libTHOR2CFmesh libNewtonMethod libForwardEuler libRungeKutta
+Simulator.Modules.Libs = libCFmeshFileWriter libCFmeshFileReader libTecplotWriter libMHD libFiniteVolume libFiniteVolumeMHD  libNewtonMethod libForwardEuler libRungeKutta
 
 # Simulator Parameters
 Simulator.Paths.WorkingDir = plugins/MHD/testcases/Cube/
@@ -47,9 +47,6 @@ Simulator.SubSystem.MeshCreator = CFmeshFileReader
 Simulator.SubSystem.CFmeshFileReader.Data.FileName = cube-hexa.CFmesh
 #cubeCoarse.CFmesh
 #cube2-fine-tetra.CFmesh
-Simulator.SubSystem.CFmeshFileReader.THOR2CFmesh.Discontinuous = true
-Simulator.SubSystem.CFmeshFileReader.THOR2CFmesh.SolutionOrder = P0
-#Simulator.SubSystem.CFmeshFileReader.convertFrom = THOR2CFmesh
 
 #---------------------------------------------------------------
 # to run explicit

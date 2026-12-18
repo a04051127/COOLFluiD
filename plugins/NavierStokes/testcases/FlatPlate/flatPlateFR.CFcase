@@ -27,7 +27,7 @@ CFEnv.RegistSignalHandlers = false
 CFEnv.OnlyCPU0Writes = false
 
 # Simulation Modules
-Simulator.Modules.Libs = libForwardEuler libPetscI libCFmeshFileWriter libCFmeshFileReader libParaViewWriter libTecplotWriter libNavierStokes libFluxReconstructionMethod libFluxReconstructionNavierStokes libTHOR2CFmesh 
+Simulator.Modules.Libs = libForwardEuler libPetscI libCFmeshFileWriter libCFmeshFileReader libParaViewWriter libTecplotWriter libNavierStokes libFluxReconstructionMethod libFluxReconstructionNavierStokes 
 
 # SubSystem Parameters
 Simulator.Paths.WorkingDir = plugins/NavierStokes/testcases/FlatPlate

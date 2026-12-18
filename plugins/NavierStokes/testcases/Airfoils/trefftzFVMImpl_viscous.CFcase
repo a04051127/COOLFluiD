@@ -47,8 +47,6 @@ Simulator.SubSystem.MeshCreator = CFmeshFileReader
 Simulator.SubSystem.CFmeshFileReader.Data.FileName = trefftz.CFmesh
 Simulator.SubSystem.CFmeshFileReader.Data.builderName = FVMCC
 Simulator.SubSystem.CFmeshFileReader.Data.polyTypeName = Lagrange
-Simulator.SubSystem.CFmeshFileReader.THOR2CFmesh.Discontinuous = true
-Simulator.SubSystem.CFmeshFileReader.THOR2CFmesh.SolutionOrder = P0
 Simulator.SubSystem.CFmeshFileReader.convertFrom = Dpl2CFmesh
 Simulator.SubSystem.CFmeshFileReader.Dpl2CFmesh.isHybrid = true
 

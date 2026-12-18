@@ -2,7 +2,7 @@
 # Comments begin with "#"
 
 # SubSystem Modules
-Simulator.Modules.Libs = libCFmeshFileWriter libCFmeshFileReader libTecplotWriter libNavierStokes libFluctSplit libFluctSplitSystem libFluctSplitSpaceTime libFluctSplitSpaceTimeNavierStokes libNewtonMethod libTHOR2CFmesh libPetscI
+Simulator.Modules.Libs = libCFmeshFileWriter libCFmeshFileReader libTecplotWriter libNavierStokes libFluctSplit libFluctSplitSystem libFluctSplitSpaceTime libFluctSplitSpaceTimeNavierStokes libNewtonMethod libPetscI
 
 # SubSystem Parameters
 Simulator.Paths.WorkingDir = plugins/NavierStokes/testcases/Naca0012/
@@ -62,7 +62,6 @@ Simulator.SubSystem.MeshCreator = CFmeshFileReader
 Simulator.SubSystem.CFmeshFileReader.Data.FileName = nacatg.CFmesh
 Simulator.SubSystem.CFmeshFileReader.Data.builderName = RDS
 Simulator.SubSystem.CFmeshFileReader.Data.polyTypeName = Lagrange
-#Simulator.SubSystem.CFmeshFileReader.convertFrom = THOR2CFmesh
 
 Simulator.SubSystem.ConvergenceMethod = NewtonIterator
 Simulator.SubSystem.NewtonIterator.Data.CFL.Value = 10.0

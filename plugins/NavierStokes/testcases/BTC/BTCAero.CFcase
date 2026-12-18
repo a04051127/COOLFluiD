@@ -11,7 +11,7 @@
 ##############################################################################
 
 # SubSystem Modules
-Simulator.Modules.Libs = libCFmeshFileWriter libCFmeshFileReader libTecplotWriter   libNavierStokes libNewtonMethod libDiscontGalerkin libTHOR2CFmesh libPetscI libAeroCoef libAeroCoefDG
+Simulator.Modules.Libs = libCFmeshFileWriter libCFmeshFileReader libTecplotWriter   libNavierStokes libNewtonMethod libDiscontGalerkin libPetscI libAeroCoef libAeroCoefDG
 
 ##############################################################################
 # Directory paths
@@ -63,12 +63,7 @@ Simulator.SubSystem.MaxNumberSteps.nbSteps = 1
 
 Simulator.SubSystem.MeshCreator = CFmeshFileReader
 Simulator.SubSystem.CFmeshFileReader.Data.FileName = BTC.CFmesh
-#Simulator.SubSystem.CFmeshFileReader.Data.convertFromFile = btc0_1_coarse.thor
-#Simulator.SubSystem.CFmeshFileReader.convertFrom = THOR2CFmesh
-#Simulator.SubSystem.CFmeshFileReader.THOR2CFmesh.Discontinuous = true
-#Simulator.SubSystem.CFmeshFileReader.THOR2CFmesh.SolutionOrder = P1
 
-#Simulator.SubSystem.CFmeshFileReader.convertFrom = THOR2CFmesh
 #Simulator.SubSystem.CFmeshFileReader.convertBack = true
 Simulator.SubSystem.Default.listTRS = InnerFaces FarField SlipWall
 ##############################################################################

@@ -28,7 +28,7 @@ CFEnv.RegistSignalHandlers = false
 #CFEnv.OnlyCPU0Writes = false
 
 # This tests the configuration file: it gives error if some options are wrong
-# This always fails with converters (THOR2CFmesh, Gambit2CFmesh, etc.): 
+# This always fails with converters (Gambit2CFmesh, etc.): 
 # deactivate the option in those cases 
 #CFEnv.ErrorOnUnusedConfig = true
 
@@ -106,8 +106,6 @@ Simulator.SubSystem.MeshCreator = CFmeshFileReader
 Simulator.SubSystem.CFmeshFileReader.Data.FileName = jets2DFR-sol.CFmesh
 #Simulator.SubSystem.CFmeshFileReader.Data.convertFromFile = jets2DQDPert.CFmesh
 Simulator.SubSystem.CFmeshFileReader.Data.CollaboratorNames = FluxReconstruction
-#Simulator.SubSystem.CFmeshFileReader.THOR2CFmesh.Discontinuous = true
-#Simulator.SubSystem.CFmeshFileReader.THOR2CFmesh.SolutionOrder = P1
 #Simulator.SubSystem.CFmeshFileReader.convertFrom = Gmsh2CFmesh
 
 Simulator.SubSystem.ConvergenceMethod = FwdEuler

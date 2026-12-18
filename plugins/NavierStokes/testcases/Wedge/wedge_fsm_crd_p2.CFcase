@@ -10,7 +10,7 @@
 # Loading of components
 ##############################################################################
 
-Simulator.Modules.Libs =  libCFmeshFileWriter libCFmeshFileReader libTecplotWriter   libNavierStokes libFluctSplit libFluctSplitScalar libFluctSplitSystem libFluctSplitSpaceTime libForwardEuler libFluctSplitNavierStokes libTHOR2CFmesh libFluctSplitHO libFluctSplitHONavierStokes
+Simulator.Modules.Libs =  libCFmeshFileWriter libCFmeshFileReader libTecplotWriter   libNavierStokes libFluctSplit libFluctSplitScalar libFluctSplitSystem libFluctSplitSpaceTime libForwardEuler libFluctSplitNavierStokes libFluctSplitHO libFluctSplitHONavierStokes
 
 ##############################################################################
 # Directory paths

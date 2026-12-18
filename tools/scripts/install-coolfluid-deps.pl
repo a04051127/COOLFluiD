@@ -579,7 +579,6 @@ sub generate_conf ()
 	mods-getall = 0
 
 	mod_AnalyticalModel    = on
-	mod_CFmesh2THOR        = on
 	mod_CFmeshCellSplitter = on
 	mod_CFmeshExtruder     = on
 	mod_CFmeshFileReader   = on
@@ -587,7 +586,6 @@ sub generate_conf ()
 	mod_CGNS2CFmesh        = on
 	mod_Gambit2CFmesh      = on
 	mod_Solver             = on
-	mod_THOR2CFmesh        = on
 	mod_TecplotWriter      = on
 	mod_Petsc              = on
 	mod_XCFcaseConverter   = on

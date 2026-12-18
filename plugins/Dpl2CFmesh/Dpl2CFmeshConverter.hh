@@ -312,7 +312,7 @@ private:
   /**
    * Reads the Dpl file
    *
-   * @pre the extension of the mesh file is ".thor"
+   * @pre the extension of the mesh file is ".dpl"
    * @throw Common::FilesystemException if the file cannot be open
   */
   void readDplFile(const boost::filesystem::path& filepath);

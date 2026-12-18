@@ -54,7 +54,6 @@ Simulator.SubSystem.Default.listTRS = InnerCells FaceBottom FaceRight FaceTop Fa
 Simulator.SubSystem.MeshCreator = CFmeshFileReader
 #Simulator.SubSystem.CFmeshFileReader.Data.builderName = RDS
 #Simulator.SubSystem.CFmeshFileReader.Data.polyTypeName = Lagrange
-#Simulator.SubSystem.CFmeshFileReader.convertFrom = THOR2CFmesh
 Simulator.SubSystem.CFmeshFileReader.Data.FileName = unst_square800n-P2.CFmesh
 
 Simulator.SubSystem.ConvergenceMethod = FwdEuler

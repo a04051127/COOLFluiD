@@ -47,7 +47,6 @@ Simulator.SubSystem.Default.listTRS = InnerCells Inlet Outlet Symm Wall #face_2 
 
 Simulator.SubSystem.MeshCreator = CFmeshFileReader
 Simulator.SubSystem.CFmeshFileReader.Data.FileName = PipeStraight3D.CFmesh #pipe_bend_half_14kn.CFmesh #Pipe3D-P0.CFL01.CFmesh
-#Simulator.SubSystem.CFmeshFileReader.convertFrom = THOR2CFmesh
 #Simulator.SubSystem.CFmeshFileReader.Data.ScalingFactor = 100
 Simulator.SubSystem.CFmeshFileReader.convertFrom = Gambit2CFmesh
 #Simulator.SubSystem.CFmeshFileReader.Gambit2CFmesh.Discontinuous = true

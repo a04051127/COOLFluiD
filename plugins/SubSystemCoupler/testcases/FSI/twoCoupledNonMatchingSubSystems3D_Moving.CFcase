@@ -13,7 +13,7 @@ Simulator.LoopMaestro.AppendIter = true
 Simulator.LoopMaestro.RestartFromPreviousSolution = true
 
 # SubSystem Modules
-Simulator.Modules.Libs = libCFmeshFileWriter libCFmeshFileReader libTecplotWriter libForwardEuler libTHOR2CFmesh libFluctSplit libFluctSplitScalar libFluctSplitSystem libFluctSplitSpaceTime libLinearAdv libLoopMaestro libSubSystemCoupler libMeshAdapterSpringAnalogy
+Simulator.Modules.Libs = libCFmeshFileWriter libCFmeshFileReader libTecplotWriter libForwardEuler libFluctSplit libFluctSplitScalar libFluctSplitSystem libFluctSplitSpaceTime libLinearAdv libLoopMaestro libSubSystemCoupler libMeshAdapterSpringAnalogy
 
 Simulator.Paths.WorkingDir = plugins/SubSystemCoupler/testcases/FSI/
 Simulator.Paths.ResultsDir       = ./
@@ -218,7 +218,6 @@ Simulator.SubSysB.MeshCreator = CFmeshFileReader
 Simulator.SubSysB.CFmeshFileReader.Data.FileName = cube.CFmesh
 Simulator.SubSysB.CFmeshFileReader.Data.builderName = RDS
 Simulator.SubSysB.CFmeshFileReader.Data.polyTypeName = Lagrange
-#Simulator.SubSysB.CFmeshFileReader.convertFrom = THOR2CFmesh
 
 Simulator.SubSysB.MeshAdapterMethod = SpringAnalogy
 Simulator.SubSysB.SpringAnalogy.Data.NbSteps = 15

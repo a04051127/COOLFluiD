@@ -11,7 +11,7 @@
 # Loading of components
 ##############################################################################
 
-Simulator.Modules.Libs = libPetscI libCFmeshFileWriter libCFmeshFileReader libTecplotWriter libNavierStokes libFluctSplit libFluctSplitSystem libNewtonMethod libFluctSplitNavierStokes libTHOR2CFmesh libGambit2CFmesh libFluctSplitHO libFluctSplitHONavierStokes
+Simulator.Modules.Libs = libPetscI libCFmeshFileWriter libCFmeshFileReader libTecplotWriter libNavierStokes libFluctSplit libFluctSplitSystem libNewtonMethod libFluctSplitNavierStokes libGambit2CFmesh libFluctSplitHO libFluctSplitHONavierStokes
 
 ##############################################################################
 # Directory paths

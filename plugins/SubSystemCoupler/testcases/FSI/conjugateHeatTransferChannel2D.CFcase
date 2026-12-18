@@ -32,7 +32,7 @@ Simulator.SubSysA.RunSequence = Body1CM:takeStep:10 \
 #!
 
 # Simulation Modules
-Simulator.Modules.Libs = libCFmeshFileWriter libCFmeshFileReader libTecplotWriter libNavierStokes libFiniteVolume libNewtonMethod libFiniteVolumeNavierStokes libTHOR2CFmesh  libFiniteElement libHeat libSubSystemCoupler libSubSystemCouplerHeat libSubSystemCouplerNavierStokes libPetscI libGambit2CFmesh libFiniteElementHeat
+Simulator.Modules.Libs = libCFmeshFileWriter libCFmeshFileReader libTecplotWriter libNavierStokes libFiniteVolume libNewtonMethod libFiniteVolumeNavierStokes libFiniteElement libHeat libSubSystemCoupler libSubSystemCouplerHeat libSubSystemCouplerNavierStokes libPetscI libGambit2CFmesh libFiniteElementHeat
 
 # Simulation Parameters
 Simulator.Paths.WorkingDir = plugins/SubSystemCoupler/testcases/FSI/

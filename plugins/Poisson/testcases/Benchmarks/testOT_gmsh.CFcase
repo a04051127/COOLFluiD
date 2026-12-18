@@ -13,7 +13,7 @@
 ### Residual = 0.54597029
 
 # Simulation Modules
-Simulator.Modules.Libs = libTHOR2CFmesh libPetscI libCFmeshFileWriter libCFmeshFileReader libParaViewWriter libGmsh2CFmesh libTecplotWriter libPoisson libFiniteVolume libFiniteVolumePoisson libNewtonMethod
+Simulator.Modules.Libs = libPetscI libCFmeshFileWriter libCFmeshFileReader libParaViewWriter libGmsh2CFmesh libTecplotWriter libPoisson libFiniteVolume libFiniteVolumePoisson libNewtonMethod
 
 #CFEnv.ErrorOnUnusedConfig = true
 CFEnv.ExceptionDumps       = false
@@ -57,9 +57,6 @@ Simulator.SubSystem.Default.listTRS = Inlet
 
 Simulator.SubSystem.MeshCreator = CFmeshFileReader
 #Simulator.SubSystem.CFmeshFileReader.Data.FileName = square.CFmesh
-#Simulator.SubSystem.CFmeshFileReader.convertFrom = THOR2CFmesh
-#Simulator.SubSystem.CFmeshFileReader.THOR2CFmesh.Discontinuous = true
-#Simulator.SubSystem.CFmeshFileReader.THOR2CFmesh.SolutionOrder = P0
 Simulator.SubSystem.CFmeshFileReader.Data.FileName = square100.CFmesh
 Simulator.SubSystem.CFmeshFileReader.Gmsh2CFmesh.Discontinuous = true
 Simulator.SubSystem.CFmeshFileReader.Gmsh2CFmesh.SolutionOrder = P0

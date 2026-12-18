@@ -1,7 +1,7 @@
 #!/bin/bash
 
 EXTENSIONS_ARRAY=(.hh .ci .cu .cxx)
-#DIRS_ARRAY=(./AnalyticalModel ./BackwardEuler ./Burgers ./CFmesh2THOR ./CFmeshCellSplitter ./CFmeshExtruder ./CFmeshFileReader ./CFmeshFileWriter ./CGNS2CFmesh ./ConvertStructMesh ./Dpl2CFmesh ./EmptySpaceMethod ./FAST2CFmesh ./ForwardEuler ./Gambit2CFmesh ./Gmsh2CFmesh ./LinearAdv ./LinearAdvSys ./MeshGenerator1D ./MeshTools ./NewtonMethod ./NonLinearAdv ./ParaViewWriter ./Pardiso ./Petsc ./PhysicalModelDummy ./RotationAdvSys ./SAMGLSS ./SimpleGlobalMeshAdapter ./TecplotWriter ./Tecplot2CFmesh ./Trilinos ./THOR2CFmesh ./RungeKutta ./RungeKutta2 ./RungeKuttaLS ./XCFcaseConverter)
+#DIRS_ARRAY=(./AnalyticalModel ./BackwardEuler ./Burgers ./CFmeshCellSplitter ./CFmeshExtruder ./CFmeshFileReader ./CFmeshFileWriter ./CGNS2CFmesh ./ConvertStructMesh ./Dpl2CFmesh ./EmptySpaceMethod ./FAST2CFmesh ./ForwardEuler ./Gambit2CFmesh ./Gmsh2CFmesh ./LinearAdv ./LinearAdvSys ./MeshGenerator1D ./MeshTools ./NewtonMethod ./NonLinearAdv ./ParaViewWriter ./Pardiso ./Petsc ./PhysicalModelDummy ./RotationAdvSys ./SAMGLSS ./SimpleGlobalMeshAdapter ./TecplotWriter ./Tecplot2CFmesh ./Trilinos ./RungeKutta ./RungeKutta2 ./RungeKuttaLS ./XCFcaseConverter)
 DIRS_ARRAY=(./RungeKuttaLS)
 
 # loop on extensions

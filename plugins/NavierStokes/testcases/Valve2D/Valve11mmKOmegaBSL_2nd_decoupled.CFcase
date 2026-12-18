@@ -11,7 +11,6 @@
 
 # Simulation Modules
 CFEnv.ExceptionLogLevel = 200
-Simulator.Modules.Libs = libCFmeshFileWriter libCFmeshFileReader libTecplotWriter libNavierStokes libKOmega libFiniteVolume libNewtonMethod libFiniteVolumeNavierStokes libFiniteVolumeKOmega libMeshTools libMeshToolsFVM libDpl2CFmesh libPetscI libTHOR2CFmesh
 
 
 # Simulation Parameters
@@ -47,7 +46,6 @@ Simulator.SubSystem.CFmeshFileReader.Data.FileName = valve11mm.CFmesh
 Simulator.SubSystem.CFmeshFileReader.Data.ScalingFactor = 1000.
 Simulator.SubSystem.CFmeshFileReader.convertFrom = Dpl2CFmesh
 #Simulator.SubSystem.CFmeshFileReader.Dpl2CFmesh.isHybrid = true
-#Simulator.SubSystem.CFmeshFileReader.convertFrom = THOR2CFmesh
 Simulator.SubSystem.CFmeshFileReader.Data.ExtraStateVarNames = WallDistance
 Simulator.SubSystem.CFmeshFileReader.Data.ExtraStateVarTags = WallDistance
 Simulator.SubSystem.CFmeshFileReader.Data.ExtraStateVarStrides = 1

@@ -10,7 +10,6 @@
 # CFEnv.TraceToStdOut = true
 
 # Simulation Modules
-Simulator.Modules.Libs = libPetscI libCFmeshFileWriter libCFmeshFileReader libTecplotWriter libNavierStokes libFiniteVolume libNewtonMethod libFiniteVolumeNavierStokes libForwardEuler libTHOR2CFmesh
 
 #Simulator.SubSystem.InteractiveParamReader.FileName = testcases/Incompressible/Poiseuille/2D/channel.inter
 #Simulator.SubSystem.InteractiveParamReader.readRate = 1
@@ -64,8 +63,6 @@ Simulator.SubSystem.Default.listTRS = InnerFaces FaceSouth FaceNorth FaceWest Fa
 
 Simulator.SubSystem.MeshCreator = CFmeshFileReader
 Simulator.SubSystem.CFmeshFileReader.Data.FileName = channelqd-fvm-8kn.CFmesh
-Simulator.SubSystem.CFmeshFileReader.THOR2CFmesh.Discontinuous = true
-Simulator.SubSystem.CFmeshFileReader.THOR2CFmesh.SolutionOrder = P0
 
 Simulator.SubSystem.LinearSystemSolver = PETSC
 Simulator.SubSystem.LSSNames = NewtonIteratorLSS

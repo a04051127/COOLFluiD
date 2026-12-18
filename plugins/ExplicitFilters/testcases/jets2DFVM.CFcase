@@ -14,7 +14,7 @@ CFEnv.OnlyCPU0Writes = true
 
 
 # SubSystem Modules
-Simulator.Modules.Libs =  libCFmeshFileWriter libCFmeshFileReader libTecplotWriter libParaViewWriter  libNavierStokes libForwardEuler libFiniteVolume libExplicitFilters libTHOR2CFmesh libFiniteVolumeNavierStokes 
+Simulator.Modules.Libs =  libCFmeshFileWriter libCFmeshFileReader libTecplotWriter libParaViewWriter  libNavierStokes libForwardEuler libFiniteVolume libExplicitFilters libFiniteVolumeNavierStokes 
 
 # SubSystem Parameters
 Simulator.Paths.WorkingDir = plugins/ExplicitFilters/testcases/
@@ -96,9 +96,6 @@ Simulator.SubSystem.Default.listTRS = InnerFaces SuperInlet SuperOutlet
 
 Simulator.SubSystem.MeshCreator = CFmeshFileReader
 Simulator.SubSystem.CFmeshFileReader.Data.FileName = jets2DFVM.CFmesh
-Simulator.SubSystem.CFmeshFileReader.THOR2CFmesh.Discontinuous = true
-Simulator.SubSystem.CFmeshFileReader.THOR2CFmesh.SolutionOrder = P0
-Simulator.SubSystem.CFmeshFileReader.convertFrom = THOR2CFmesh
 Simulator.SubSystem.CFmeshFileReader.ParReadCFmesh.ParCFmeshFileReader.NbOverlapLayers = 2
 
 #Simulator.SubSystem.MeshCreator = FileMeshReaderModule

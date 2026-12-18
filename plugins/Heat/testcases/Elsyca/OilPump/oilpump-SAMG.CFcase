@@ -45,7 +45,6 @@ Simulator.SubSystem.MeshCreator = CFmeshFileReader
 Simulator.SubSystem.CFmeshFileReader.Data.FileName = oilpump.CFmesh
 Simulator.SubSystem.CFmeshFileReader.Data.builderName = FiniteElement
 Simulator.SubSystem.CFmeshFileReader.Data.polyTypeName = Lagrange
-#Simulator.SubSystem.CFmeshFileReader.convertFrom = THOR2CFmesh
 
 #Simulator.SubSystem.MeshCreator = FileMeshReaderModule
 #Simulator.SubSystem.FileMeshReaderModule.Data.FileName = oilpump.hdf5

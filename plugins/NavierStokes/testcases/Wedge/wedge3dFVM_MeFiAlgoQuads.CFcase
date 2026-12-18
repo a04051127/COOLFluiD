@@ -2,8 +2,8 @@
 # 
 # This COOLFluiD CFcase file tests: 
 # 
-# Finite Volume, Euler3D, Forward Euler, mesh with triangles, converter from 
-# THOR to CFmesh, second-order reconstruction with Venkatakhrisnan limiter, 
+# Finite Volume, Euler3D, Forward Euler, mesh with triangles, CFmesh input,
+# second-order reconstruction with Venkatakhrisnan limiter, 
 # supersonic inlet and outlet, slip wall BC, mesh fitting algorithm 
 #
 ################################################################################

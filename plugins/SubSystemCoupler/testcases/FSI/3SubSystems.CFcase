@@ -8,7 +8,7 @@ Simulator.SimpleMaestro.GlobalStopCondition = GlobalMaxNumberSteps
 Simulator.SimpleMaestro.GlobalMaxNumberSteps.nbSteps = 1
 
 # SubSystem Modules
-Simulator.Modules.Libs = libCFmeshFileWriter libCFmeshFileReader libTecplotWriter  libForwardEuler libTHOR2CFmesh libFluctSplit libFluctSplitScalar libFluctSplitSystem libFluctSplitSpaceTime libLinearAdv libFiniteElement libHeat libNewtonMethod libFiniteElementHeat
+Simulator.Modules.Libs = libCFmeshFileWriter libCFmeshFileReader libTecplotWriter  libForwardEuler libFluctSplit libFluctSplitScalar libFluctSplitSystem libFluctSplitSpaceTime libLinearAdv libFiniteElement libHeat libNewtonMethod libFiniteElementHeat
 
 Simulator.Paths.WorkingDir = plugins/SubSystemCoupler/testcases/FSI/
 Simulator.Paths.ResultsDir       = ./

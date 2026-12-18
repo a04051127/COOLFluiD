@@ -44,8 +44,6 @@ Simulator.SubSystem.Default.listTRS = InnerFaces Airfoil Flap Slat FarField
 
 Simulator.SubSystem.MeshCreator = CFmeshFileReader
 Simulator.SubSystem.CFmeshFileReader.Data.FileName = 3elem.CFmesh
-Simulator.SubSystem.CFmeshFileReader.THOR2CFmesh.Discontinuous = true
-Simulator.SubSystem.CFmeshFileReader.THOR2CFmesh.SolutionOrder = P0
 Simulator.SubSystem.CFmeshFileReader.convertFrom = Dpl2CFmesh
 Simulator.SubSystem.CFmeshFileReader.Dpl2CFmesh.isHybrid = true
 

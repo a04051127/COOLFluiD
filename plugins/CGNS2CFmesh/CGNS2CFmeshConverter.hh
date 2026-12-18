@@ -276,20 +276,6 @@ protected: // helper functions
 private: // helper functions
 
   /**
-   * Writes the THOR file when converting back to THOR
-   * Useful for debugging purposes.
-   * @see convertBack()
-   */
-  void writeTHOR(const boost::filesystem::path& filepath);
-
-  /**
-   * Writes the SP file when converting back to THOR
-   * Useful for debugging purposes.
-   * @see convertBack()
-   */
-  void writeSP(const boost::filesystem::path& filepath);
-
-  /**
    * Adjust the node(= state) numbering to make it stick to the
    * COOLFluiD convention.
    */

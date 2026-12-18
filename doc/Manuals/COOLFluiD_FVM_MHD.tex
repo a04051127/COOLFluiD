@@ -321,22 +321,6 @@ In this case the solver expects a file called {\tt input.neu} placed inside the 
 {\bf WATCH OUT:} {\it all Gambit settings must be commented out when restarting from a previous CFmesh solution 
   (see Restart option).}
 
-\subsubsection{Reading from THOR files}
-
-{\bf Required libs:~} libTHOR2CFmesh.
-
-If the mesh file is not yet in CFmesh format and it's coming from the THOR code mesh format,
-the following settings must be defined:
-
-\begin{lstlisting}[breaklines]
-Simulator.SubSystem.CFmeshFileReader.THOR2CFmesh.Discontinuous = true
-Simulator.SubSystem.CFmeshFileReader.THOR2CFmesh.SolutionOrder = P0
-Simulator.SubSystem.CFmeshFileReader.convertFrom = THOR2CFmesh
-\end{lstlisting}
-In this case the solver expects a mesh file called {\tt input.thor} and a super patch file called {\tt input.SP} placed inside the working directory.\\
-{\bf WATCH OUT:} {\it all THOR settings must be commented out when restarting from a previous CFmesh solution
-  (see Restart option).}
-
 \subsection{Convergence method}
 
 {\bf Required libs:~} libBackwardEuler libBackwardEulerMHD libNewtonMethod.

@@ -98,7 +98,7 @@ void CommandsToTRSMapper::processCommand( Common::SafePtr<NumericalCommand> comP
       msg += "the TRS with name ";
       msg += *trsNameItr;
       msg += " was not found. Is the TRS";
-      msg += " name in CFcase the same as in CFmesh or THOR SP file??\n";
+      msg += " name in CFcase the same as in CFmesh or SP file??\n";
       throw TrsNotFoundException (FromHere(),msg);
     }
 

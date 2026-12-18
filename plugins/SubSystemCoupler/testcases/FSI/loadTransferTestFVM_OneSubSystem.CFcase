@@ -33,7 +33,7 @@ Simulator.SubSysA.RunSequence = SubSystemCouplerMesh2:dataTransferRead \
 
 
 # SubSystem Modules
-Simulator.Modules.Libs = libCFmeshFileWriter libCFmeshFileReader libTecplotWriter libNavierStokes libTHOR2CFmesh libFiniteVolume libFiniteVolumeNavierStokes libPetscI libNewtonMethod libMeshFEMMove libFiniteElement libStructMech libFiniteElementStructMech libGambit2CFmesh libLoopMaestro libSubSystemCoupler libSubSystemCouplerNavierStokes libFluctSplit libMeshTools
+Simulator.Modules.Libs = libCFmeshFileWriter libCFmeshFileReader libTecplotWriter libNavierStokes libFiniteVolume libFiniteVolumeNavierStokes libPetscI libNewtonMethod libMeshFEMMove libFiniteElement libStructMech libFiniteElementStructMech libGambit2CFmesh libLoopMaestro libSubSystemCoupler libSubSystemCouplerNavierStokes libFluctSplit libMeshTools
 
 Simulator.Paths.WorkingDir = plugins/SubSystemCoupler/testcases/FSI/
 Simulator.Paths.ResultsDir       = ./
