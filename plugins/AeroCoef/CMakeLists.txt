@@ -9,31 +9,6 @@ CF_ADD_PLUGIN_LIBRARY ( AeroCoef )
 
 ##################################################################
 
-LIST ( APPEND AeroCoefFS_files
-AeroCoefFS.hh
-NavierStokes2DConsComputeAero.hh
-NavierStokes2DConsComputeAero.cxx
-NavierStokes3DConsComputeAero.hh
-NavierStokes3DConsComputeAero.cxx
-NavierStokes2DConsComputeAeroHO.hh
-NavierStokes2DConsComputeAeroHO.cxx
-NavierStokes3DConsComputeAeroHO.hh
-NavierStokes3DConsComputeAeroHO.cxx
-NavierStokes2DConsComputeAeroHOIsoP2.hh
-NavierStokes2DConsComputeAeroHOIsoP2.cxx
-NavierStokesConsComputeAero.hh
-NavierStokesConsComputeAero.cxx
-NavierStokesSkinFrictionHeatFluxFS.hh
-NavierStokesSkinFrictionHeatFluxFS.ci
-NavierStokesSkinFrictionHeatFluxFS.cxx
-)
-
-LIST ( APPEND AeroCoefFS_requires_mods FluctSplit )
-LIST ( APPEND AeroCoefFS_libs FluctSplit NavierStokes Framework )
-CF_ADD_PLUGIN_LIBRARY ( AeroCoefFS )
-
-##################################################################
-
 LIST ( APPEND AeroCoefFVM_files
 AeroCoefFVM.hh
 AeroForcesFVMCC.hh
